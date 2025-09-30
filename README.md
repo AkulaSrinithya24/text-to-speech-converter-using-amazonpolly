@@ -1,4 +1,9 @@
 # Text-to-Speech Converter using Amazon Polly 🎙️💻
+<img width="918" height="425" alt="image" src="https://github.com/user-attachments/assets/f5ed5549-c813-4ceb-b15c-cf1035c70f8a" />
+<img width="910" height="506" alt="image" src="https://github.com/user-attachments/assets/4868754e-62c7-4df1-96f1-e9e744e0b809" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7580f96b-99b9-4048-ac9d-0b4798d11796" />
+
+
 
 🚀 This is my **cloud-based project** where I built a **Text-to-Speech Converter** leveraging the power of AWS services — **Amazon Polly, AWS Lambda, API Gateway, S3, and IAM**.  
 It was developed as part of my **AWS Semester Project**.
